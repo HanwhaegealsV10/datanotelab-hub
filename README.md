@@ -10,9 +10,9 @@
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 허브 메인. 히어로, 카테고리 필터·검색·정렬, 40편 요약 카드(`#post-번호` 앵커), 공식 채널·리틀리 섹션, 정적 JSON-LD(`WebSite` + `Organization` + `ItemList`) |
+| `index.html` | 허브 메인. 히어로, 카테고리 필터·검색·정렬, 40편 요약 카드(`#post-번호` 앵커), 공식 채널 섹션, 정적 JSON-LD(`WebSite` + `Organization` + `ItemList`) |
 | `about.html` | 운영자 `데이터노트랩` 소개, 콘텐츠 원칙, 공식 채널, AI·검색엔진 크롤링 정책, 면책 안내 |
-| `llms.txt` | AI 검색엔진·LLM용 표준 안내 문서(사이트 정체성, 인용 정책, 공식 채널 6곳, 카테고리별 글 요약·원문 링크) |
+| `llms.txt` | AI 검색엔진·LLM용 표준 안내 문서(사이트 정체성, 인용 정책, 공식 채널 7곳, 카테고리별 글 요약·원문 링크) |
 | `robots.txt` | `*`와 Googlebot·Bingbot·Yeti·OAI-SearchBot·ChatGPT-User·GPTBot·PerplexityBot·Perplexity-User·ClaudeBot·Claude-SearchBot·Claude-User·Google-Extended·Applebot-Extended 모두 `Allow: /`, `Sitemap:` 항목 포함 |
 | `sitemap.xml` | 허브 페이지와 40편 요약 카드 앵커(`#post-번호`) 목록. 원문 canonical이 티스토리임을 주석으로 명시 |
 | `feed.xml` | RSS 2.0 피드(40편 요약 + 원문 링크) |
@@ -24,7 +24,7 @@
 
 - **원문 전체 복붙 금지**: 각 카드는 요약만 담고, 전문은 티스토리 원문(`https://3939mu.tistory.com/{번호}`)으로 연결합니다.
 - **canonical 존중**: 각 글의 canonical은 티스토리 원문이며, 허브 앵커는 요약 카드 위치만 가리킵니다.
-- **공식 링크만 사용**: 티스토리, YouTube(`@Korea_infonfund`), TikTok·Instagram·Threads(`@kr1min_brief`), 리틀리(`https://litt.ly/everythingispossible_`) 6곳. 제휴 링크는 직접 배치하지 않습니다.
+- **공식 링크만 사용**: 티스토리, YouTube(`@Korea_infonfund`), TikTok·Instagram·Threads(`@kr1min_brief`), 리틀리(`https://litt.ly/everythingispossible_`), 네이버 크리에이터 샵(`https://cshop.naver.com/data_and_life`) 7곳. 제휴 링크는 직접 배치하지 않습니다.
 - **개인정보 0건**: 실명·연락처·내부 경로 없이 브랜드명 `데이터노트랩`만 사용합니다.
 
 ## GitHub Pages 배포 (권장)
