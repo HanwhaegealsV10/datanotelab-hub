@@ -3,6 +3,7 @@
   <!-- 각 글의 canonical 원문은 https://3939mu.tistory.com/{id} 이고, 이 사이트에는 제목·발행일·카테고리·2~3줄 요약 카드만 있습니다. 아래 #post-{id} 앵커는 허브 페이지 안의 해당 카드 위치를 가리킵니다. -->
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/about.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-45</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-44</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-43</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-42</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -19,7 +20,6 @@
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-28</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-27</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-26</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-25</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-24</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-23</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-22</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
