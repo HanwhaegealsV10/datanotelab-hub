@@ -6,7 +6,7 @@
 
 - [홈](https://hanwhaegealsv10.github.io/datanotelab-hub/): 최신순 공개 글 44편 요약 카드, 카테고리 필터, 공식 채널 안내
 - [사이트 소개](https://hanwhaegealsv10.github.io/datanotelab-hub/about.html): 운영 주체, 콘텐츠 원칙, AI·검색엔진 크롤링 정책
-- [사이트맵](https://hanwhaegealsv10.github.io/datanotelab-hub/sitemap.xml): 허브 페이지와 요약 카드 앵커(#post-번호) 목록
+- [사이트맵](https://hanwhaegealsv10.github.io/datanotelab-hub/sitemap.xml): 허브 홈·소개 페이지 canonical URL 목록 (개별 글 원문은 티스토리, 전체 요약 목록은 llms.txt·feed.xml 참고)
 - [RSS 피드](https://hanwhaegealsv10.github.io/datanotelab-hub/feed.xml): 최신 글 요약 피드
 - [robots.txt](https://hanwhaegealsv10.github.io/datanotelab-hub/robots.txt): 검색엔진·AI 크롤러 전면 허용
 

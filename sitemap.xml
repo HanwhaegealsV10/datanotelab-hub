@@ -1,50 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 각 글의 canonical 원문은 https://3939mu.tistory.com/{id} 이고, 이 사이트에는 제목·발행일·카테고리·2~3줄 요약 카드만 있습니다. 아래 #post-{id} 앵커는 허브 페이지 안의 해당 카드 위치를 가리킵니다. -->
+  <!-- 사이트맵에는 실제 canonical HTML 페이지만 넣습니다(허브 홈·소개). 개별 글의 canonical 원문은 https://3939mu.tistory.com/{id} 이고, 전체 글 목록은 feed.xml·llms.txt·홈 JSON-LD ItemList에서 확인할 수 있습니다. -->
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/about.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-49</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-48</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-47</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-46</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-45</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-44</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-43</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-42</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-41</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-40</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-39</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-38</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-37</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-36</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-35</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-34</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-33</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-29</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-28</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-27</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-26</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-24</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-23</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-22</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-21</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-20</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-19</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-18</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-17</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-16</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-15</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-14</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-13</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-12</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-11</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-10</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-9</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-8</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-7</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-6</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-5</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-4</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-3</loc><lastmod>2024-09-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hanwhaegealsv10.github.io/datanotelab-hub/#post-2</loc><lastmod>2024-09-03</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
