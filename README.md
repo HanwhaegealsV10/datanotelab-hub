@@ -4,18 +4,18 @@
 
 - 배포 URL(기본값): `https://hanwhaegealsv10.github.io/datanotelab-hub/`
 - 브랜드명: `데이터노트랩`
-- 공개 글 요약 카드: 41편 (티스토리 `/2`~`/24`, `/26`~`/29`, `/33`~`/46` — `/25`는 2027-01-01 삭제됨)
+- 공개 글 요약 카드: 44편 (티스토리 `/2`~`/24`, `/26`~`/29`, `/33`~`/49` — `/25`는 2027-01-01 삭제됨)
 
 ## 파일 구성
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 허브 메인. 히어로, 카테고리 필터·검색·정렬, 41편 요약 카드(`#post-번호` 앵커), 공식 채널 섹션, 정적 JSON-LD(`WebSite` + `Organization` + `ItemList`) |
+| `index.html` | 허브 메인. 히어로, 카테고리 필터·검색·정렬, 44편 요약 카드(`#post-번호` 앵커), 공식 채널 섹션, 정적 JSON-LD(`WebSite` + `Organization` + `ItemList`) |
 | `about.html` | 운영자 `데이터노트랩` 소개, 콘텐츠 원칙, 공식 채널, AI·검색엔진 크롤링 정책, 면책 안내 |
 | `llms.txt` | AI 검색엔진·LLM용 표준 안내 문서(사이트 정체성, 인용 정책, 공식 채널 7곳, 카테고리별 글 요약·원문 링크) |
 | `robots.txt` | `*`와 Googlebot·Bingbot·Yeti·OAI-SearchBot·ChatGPT-User·GPTBot·PerplexityBot·Perplexity-User·ClaudeBot·Claude-SearchBot·Claude-User·Google-Extended·Applebot-Extended 모두 `Allow: /`, `Sitemap:` 항목 포함 |
-| `sitemap.xml` | 허브 페이지와 41편 요약 카드 앵커(`#post-번호`) 목록. 원문 canonical이 티스토리임을 주석으로 명시 |
-| `feed.xml` | RSS 2.0 피드(41편 요약 + 원문 링크) |
+| `sitemap.xml` | 허브 페이지와 44편 요약 카드 앵커(`#post-번호`) 목록. 원문 canonical이 티스토리임을 주석으로 명시 |
+| `feed.xml` | RSS 2.0 피드(44편 요약 + 원문 링크) |
 | `assets/style.css` | 라이트/다크 자동 대응 반응형 스타일(흰 배경·먹색·포인트 1색) |
 | `assets/app.js` | 카테고리 필터·키워드 검색·최신순/오래된순 정렬(JS가 꺼져 있어도 최신순 전체 목록이 그대로 보임) |
 | `assets/favicon.svg` | 파비콘·JSON-LD 로고 |
